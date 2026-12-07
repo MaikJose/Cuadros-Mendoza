@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2? family= Raleway:wght@300;400;700 & display=swap');
+
+:root{
+    --background: linear-gradient(135deg, #667eea76 0%, #764ba298 100%);
+    --color-primary: #667eea;
+    --color-secundary: #764ba2;
+    --boton-padding: 20px 40px;
+}
+
+body{
+    font-family: 'Raleway', sans-serif;
+}
+.btn btn-primary btn-block{
+	weight: 100px;
+}
+
+
+.container{
+    width: 90%;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 10px 0;
+    max-width: 1200px;
+}
+
+.hero__title{
+    padding: 10px;
+    color: #2f50e6;
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.subtitle{
+    color: rgb(5, 80, 142);
+    font-size: 1.5rem;
+    margin-bottom: 5px;
+    text-align: center;
+}
+
+
+.hero__subtitle{
+    font-size: 2rem;
+    font-weight: 300;
+    margin: 15px 0;
+}
+
+.products{
+    background: linear-gradient(120deg, #667eea5b 0%, #a87cebb9 100%);
+}
+
+.products__grid{
+    display: grid;
+    height: 570px;
+    grid-template-areas: 
+    "img11 img11 img21 img41"
+    "img11 img11 img53 img61";
+    gap: 10px;
+    padding: 10px;
+}
+
+.products__item{
+    position: relative;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+}
+
+.products__img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    cursor: pointer;
+}
+
+.products__item:nth-of-type(1){
+    grid-area: img11;
+}
+
+.products__item:nth-of-type(2){
+    grid-area: img21;
+}
+.products__item:nth-of-type(3){
+    grid-area: img41;
+}
+.products__item:nth-of-type(4){
+    grid-area: img53;
+}
+.products__item:nth-of-type(5){
+    grid-area: img61;
+}
+
+.products__hover{
+    position: absolute;
+    background: #de54b2c3;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    color: #fff;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transform: translateX(100%);
+    cursor: pointer;
+    transition: transform .3s ease-in-out;
+}
+
+.products__item:hover .products__hover{
+    transform: translateX(0%);
+}
+
+.products__icon{
+    margin-top: 10px;
+    font-size: 10px;
+}
+ .input{
+	 position: relative;
+ }

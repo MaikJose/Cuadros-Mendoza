@@ -1,0 +1,445 @@
+@import url('https://fonts.googleapis.com/css2? family= Raleway:wght@300;400;700 & display=swap');
+
+ .root{
+    --background: linear-gradient(120deg, #667eea7e 0%, #835ebbdb 100%);
+    --color-primary: #2f50e6;
+    --color-secundary: #8431d6;
+    --boton-padding: 20px 40px;
+    font-family: 'Raleway', sans-serif;
+}
+
+.body{
+    font-family:'Raleway', sans-serif;
+    margin: 0px;
+}
+
+.container{
+    width: 100%;
+    margin: 0 auto;
+    overflow: hidden;
+    padding: 10px 0;
+    max-width: 1200px;
+}
+
+
+.subtitle{
+    color: #2f50e6;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-align: left;
+
+}
+
+.hero{
+    background: linear-gradient(120deg, #667eea7e 0%, #835ebbdb 100%);
+    height: 100vh;
+}
+
+.hero.container{
+    padding: 0;
+}
+
+.nav{
+    display: flex;
+    justify-content: normal;
+    height: 80px;
+    padding: 10px;
+    align-items: center;
+    font-weight: 700;
+}
+
+.nav__items{
+    color: black;
+    text-decoration: none;
+    margin-right: 40px;
+    padding: 20px 20px;
+    font-weight: inherit;
+    border: 2px solid #2f50e6;
+}
+
+.nav__items--cta{
+    text-align: right;
+    align-items: right;
+    border : 2px solid #fff;
+    color: rgb(255, 255, 255);
+    background-color: #2f50e6;
+    margin-left: 200px;
+    border-radius: 30px;
+    padding: 20px 40px;
+}
+
+.nav__items--footer{
+    padding: 10px;
+}
+
+.navbar-right {
+    float: right!important;
+    margin-right: -15px;
+}
+
+
+.btn {
+    display: inline-block;
+    padding: 6px 12px;
+    margin-bottom: 0;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.42857143;
+    text-align: center;
+    white-space: nowrap;
+    vertical-align: middle;
+    -ms-touch-action: manipulation;
+    touch-action: manipulation;
+    cursor: pointer;
+    -webkit-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+    background-image: none;
+    border: 1px solid transparent;
+    border-radius: 4px;
+}
+
+.hero__container{
+    display: flex;
+    height: calc(90vh - 70px);
+    align-items: center;
+    color: black;
+    padding: 10px;
+}
+
+
+.hero__texts{
+    width: 80%;
+    margin-bottom: 100px;
+}
+
+.hero__title{
+    font-size: 3.2rem;
+    padding: 10px;
+    text-align: center;
+    color: #2f50e6;
+}
+
+.hero__subtitle{
+    font-size: 2rem;
+    font-weight: 300;
+    margin: 15px 0;
+    text-align: center;
+}
+
+.hero__cta{
+    display: inline-block;
+    background: var(--color-primary);
+    padding: var(--boton-padding);
+    color: var(--color-primary);
+    text-decoration: none;
+    border-radius: 40px;
+}
+
+/*Testimonios*/
+
+.testimony__grid{
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3px;
+    
+}
+
+.testimony__item{
+    width: 95%;
+    margin: 0 auto;
+    background: #4d6bf2c0;
+    box-shadow: 0 8px 10px rgba(66,66,66, .5);
+    border-radius: 7px;
+    padding: 30px 25px;
+    color: #fff;
+    margin-bottom: 50px;
+}
+
+.testimony__person{
+    display: flex;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.testimony__img{
+    width: 100px;
+    min-width: 100px;
+    height: 100px;
+    object-fit: cover;
+    object-position: top;
+    border-radius: 50%;
+    border: 3px solid #fff;
+    margin-right: 30px;
+}
+
+.testimony__name{
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+}
+
+.testimony__verification{
+    color: #f0a66a;
+    font-weight: 700;
+}
+
+.testimony__review{
+    font-weight: 300;
+}
+
+/*About*/
+
+.about{
+    min-height: 500px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    justify-items: center;
+    align-items: center;
+}
+
+.about__imag{
+    text-align: left;
+}
+
+.about__picture{
+    max-width: 70%;
+    align-content: center;
+}
+
+.about__paragraph{
+    margin-bottom: 20px;
+    line-height: 1.5;
+    font-weight: 300;
+}
+
+
+/* Footer*/
+
+.footer{
+    background: var(--color-primary);
+}
+
+.footer__icons{
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 30px;
+}
+
+.footer__container-icons{
+    display: inline-block;
+    width: 60px;
+    height: 60px;
+    color: #fff;
+    text-align: center;
+    line-height: 4;
+    margin-left: 10px;
+
+}
+
+.footer__icon{
+    color: inherit;
+    font-size: 30px;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.fa.footer__icon{
+    line-height: 60px;
+}
+
+
+.footer__grid{
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 5px;
+    align-items: center;
+}
+
+.footer__title{
+    font-weight: 400;
+    color: #fff;
+    font-size: 2rem;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+/* Responsive design */
+
+@media screen and (max-width: 800px) {
+    :root{
+        --boton-padding: 18px 40px;
+    }
+
+    .nav{
+        justify-content: space-around;
+    }
+
+    .nav__items--cta{
+        border: none;
+    }
+
+    .nav__items{
+        font-weight: 400;
+        border-bottom: 1px solid #fff;
+        margin-right: 0;
+    }
+    
+    .nav__items--footer{
+        border: none;
+    }
+
+    .hero__texts{
+        width: 100%;
+        margin-bottom: 80px;
+    }
+
+    .hero__title{
+        font-size: 2.5rem;
+    }
+
+    .hero__subtitle{
+        font-size: 1.5rem;
+    }
+
+    /* About */
+
+    .presentation__copy{
+        width: 100%;
+    }
+
+    .about{
+        grid-template-columns: 1fr;
+    }
+
+    .about.container{
+        padding-top: 30px;
+    }
+
+    .about__imag--left{
+        text-align: center;
+    }
+
+    .about__texts:last-child{
+        grid-row: 3/4;
+    }
+
+    /* My Products*/
+    
+    .products__grid{
+        grid-template-areas: 
+        "img11 img11 imag21 img21"
+        "img11 img11 img41 img41"
+        "img53 img53 img61 img61";
+    }
+
+    /*Testimony*/
+
+    .testimony__grid{
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    /*Fouter*/
+
+    .footer__grid{
+        grid-template-columns: 1fr;
+    }
+
+    .footer__contact{
+        grid-row: 1/2;
+    }
+}
+
+@media screen and (max-width: 500px){
+    :root{
+        --boton-padding: 15px 35px;
+    }
+
+    .subtitle{
+        font-size: 1rem;
+        margin-bottom: 20px;
+    }
+
+    .nav{
+        flex-wrap: wrap;
+        justify-content: space-evenly;
+        margin-top: 5px;
+    }
+
+    .nav__items{
+        padding: 0 10px;
+        border: 0;
+    }
+
+    .hero__texts{
+        text-align: center;
+        margin-bottom: 100px;
+    }
+
+    .hero__title{
+        font-size: 1rem;
+    }
+
+    .footer__container-icons{
+        display: inline-block;
+        width: 60px;
+        height: 30px;
+        color: #fff;
+        text-align: center;
+        border: 1px solid #fff;
+        border-radius: 50%;
+        line-height: 4;
+    }
+
+    /*About*/
+
+    .presentation__picture{
+        width: 120px;
+        height: 120px;
+    }
+
+    .about{
+        row-gap: 10px;
+    }
+
+    .about.container{
+        padding-top: 10px;
+    }
+
+    /*My Products*/
+
+    .products__grid{
+        grid-template-areas:
+        "img11"
+        "img21"
+        "img41"
+        "img53"
+        "img61";
+        height: auto;
+        grid-template-rows: repeat(5, 300px);
+        grid-auto-rows: 250px;
+        gap: 10px;
+    }
+
+    /*Testimony*/
+
+    .testimony__item{
+        padding: 30px 15px;
+    }
+
+    .testimony__person{
+        flex-direction: column;
+    }
+
+    .testimony__texts{
+        text-align: center;
+    }
+
+    .testimony__img{
+        margin: 0;
+        margin-bottom: 20px;
+    }
+
+}
